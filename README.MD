@@ -46,7 +46,7 @@ A plataforma propõe um ambiente que reúne informações dos profissionais, ava
 
 ## Protótipo
 
-O protótipo foi desenvolvido para demonstrar a navegação, a organização das funcionalidades e a experiência dos usuários na plataforma.
+O protótipo foi idealizado como um aplicativo mobile, com foco em oferecer uma experiência prática e intuitiva para os usuários. Por isso, o protótipo foi desenvolvido com uma interface pensada principalmente para dispositivos móveis, proporcionando uma melhor visualização e navegação em celulares.
 
 <div align="center">
   <img 
